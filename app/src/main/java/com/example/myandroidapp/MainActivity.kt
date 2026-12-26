@@ -36,7 +36,7 @@ class MainActivity : AppCompatActivity() {
         handler.postDelayed(popupRunnable, 5000L)
     }
     override fun onPause() {
-        isActivy = false
+        isActive = false
         handler.removeCallbacks(popupRunnable)
         dialog?dismiss()
         dialog = null
