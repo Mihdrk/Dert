@@ -14,7 +14,7 @@ class MainActivity : AppCompatActivity() {
     private val isActive = false
     private val popupRunnable = object : Runnable {
         override fun() {
-            if (!isActivy || isFinishing || isDestroyed) return
+            if (!isActive || isFinishing || isDestroyed) return
             showNewYearDialog()
             handler.postDelayed(this, 5000L)
         }
@@ -31,7 +31,7 @@ class MainActivity : AppCompatActivity() {
     }
     override fun onResume() {
         super.onResume()
-        isActivy = true
+        isActive = true
         handler.removeCallbacks(popupRunnable)
         handler.postDelayed(popupRunnable, 5000L)
     }
