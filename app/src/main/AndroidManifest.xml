@@ -2,6 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
+        android:icon=""
         android:allowBackup="true"
         android:label="Новый год"
         android:supportsRtl="true"
